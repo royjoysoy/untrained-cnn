@@ -1,0 +1,356 @@
+nohup: ignoring input
+============================================================
+Loading splits
+  Train: 3117 samples
+  Val  : 471 samples
+  Test : 920 samples
+
+============================================================
+VARIANT: 1D_FLATTEN
+
+  Training 1d_flatten | device=cuda
+  Epoch 01/50 | train=1.4014 val=1.4250 ✓ best
+  Epoch 02/50 | train=1.3822 val=1.3626 ✓ best
+  Epoch 03/50 | train=1.3649 val=1.4324 (no improve 1/10)
+  Epoch 04/50 | train=1.3324 val=1.3630 (no improve 2/10)
+  Epoch 05/50 | train=1.2972 val=1.3978 (no improve 3/10)
+  Epoch 06/50 | train=1.2860 val=1.3198 ✓ best
+  Epoch 07/50 | train=1.2431 val=1.2418 ✓ best
+  Epoch 08/50 | train=1.2158 val=1.2842 (no improve 1/10)
+  Epoch 09/50 | train=1.1959 val=1.2490 (no improve 2/10)
+  Epoch 10/50 | train=1.1833 val=1.1929 ✓ best
+  Epoch 11/50 | train=1.1518 val=1.1506 ✓ best
+  Epoch 12/50 | train=1.1518 val=1.1527 (no improve 1/10)
+  Epoch 13/50 | train=1.1337 val=1.1633 (no improve 2/10)
+  Epoch 14/50 | train=1.0928 val=1.1423 ✓ best
+  Epoch 15/50 | train=1.0976 val=1.1113 ✓ best
+  Epoch 16/50 | train=1.0815 val=1.1200 (no improve 1/10)
+  Epoch 17/50 | train=1.0637 val=1.1130 (no improve 2/10)
+  Epoch 18/50 | train=1.0513 val=1.1239 (no improve 3/10)
+  Epoch 19/50 | train=1.0396 val=1.1135 (no improve 4/10)
+  Epoch 20/50 | train=1.0162 val=1.0883 ✓ best
+  Epoch 21/50 | train=1.0030 val=1.1041 (no improve 1/10)
+  Epoch 22/50 | train=0.9916 val=1.0838 ✓ best
+  Epoch 23/50 | train=0.9965 val=1.0798 ✓ best
+  Epoch 24/50 | train=0.9733 val=1.0771 ✓ best
+  Epoch 25/50 | train=0.9503 val=1.0580 ✓ best
+  Epoch 26/50 | train=0.9447 val=1.2016 (no improve 1/10)
+  Epoch 27/50 | train=0.9234 val=1.0338 ✓ best
+  Epoch 28/50 | train=0.9229 val=1.0941 (no improve 1/10)
+  Epoch 29/50 | train=0.9149 val=1.1873 (no improve 2/10)
+  Epoch 30/50 | train=0.8858 val=1.0315 ✓ best
+  Epoch 31/50 | train=0.8628 val=1.1516 (no improve 1/10)
+  Epoch 32/50 | train=0.8473 val=1.0771 (no improve 2/10)
+  Epoch 33/50 | train=0.8189 val=1.0709 (no improve 3/10)
+  Epoch 34/50 | train=0.8040 val=1.0646 (no improve 4/10)
+  Epoch 35/50 | train=0.8021 val=1.2346 (no improve 5/10)
+  Epoch 36/50 | train=0.7744 val=1.0744 (no improve 6/10)
+  Epoch 37/50 | train=0.6912 val=1.0817 (no improve 7/10)
+  Epoch 38/50 | train=0.6756 val=1.1344 (no improve 8/10)
+  Epoch 39/50 | train=0.6648 val=1.0757 (no improve 9/10)
+  Epoch 40/50 | train=0.6388 val=1.0694 (no improve 10/10)
+  Early stopping at epoch 40
+  Training done in 456.2 min
+  Evaluating on test set...
+  AD vs CN  | BalAcc: 0.5245 | AUC: 0.5986
+  Age       | MAE: 5.7033   | r: 0.1404
+  Sex       | BalAcc: 0.8350 | AUC: 0.9206
+
+============================================================
+VARIANT: 1D_PROFILE
+
+  Training 1d_profile | device=cuda
+  Epoch 01/50 | train=1.4049 val=1.4109 ✓ best
+  Epoch 02/50 | train=1.3857 val=1.3974 ✓ best
+  Epoch 03/50 | train=1.3476 val=1.3498 ✓ best
+  Epoch 04/50 | train=1.3111 val=1.3395 ✓ best
+  Epoch 05/50 | train=1.2956 val=1.2889 ✓ best
+  Epoch 06/50 | train=1.2658 val=1.2652 ✓ best
+  Epoch 07/50 | train=1.2613 val=1.2848 (no improve 1/10)
+  Epoch 08/50 | train=1.2460 val=1.3335 (no improve 2/10)
+  Epoch 09/50 | train=1.2340 val=1.2363 ✓ best
+  Epoch 10/50 | train=1.2306 val=1.2453 (no improve 1/10)
+  Epoch 11/50 | train=1.2211 val=1.2321 ✓ best
+  Epoch 12/50 | train=1.2117 val=1.2171 ✓ best
+  Epoch 13/50 | train=1.2034 val=1.3217 (no improve 1/10)
+  Epoch 14/50 | train=1.1905 val=1.2422 (no improve 2/10)
+  Epoch 15/50 | train=1.1752 val=1.2648 (no improve 3/10)
+  Epoch 16/50 | train=1.1845 val=1.2131 ✓ best
+  Epoch 17/50 | train=1.1566 val=1.2060 ✓ best
+  Epoch 18/50 | train=1.1618 val=1.2762 (no improve 1/10)
+  Epoch 19/50 | train=1.1518 val=1.1839 ✓ best
+  Epoch 20/50 | train=1.1465 val=1.2038 (no improve 1/10)
+  Epoch 21/50 | train=1.1519 val=1.1906 (no improve 2/10)
+  Epoch 22/50 | train=1.1266 val=1.1808 ✓ best
+  Epoch 23/50 | train=1.1189 val=1.1564 ✓ best
+  Epoch 24/50 | train=1.0922 val=1.2164 (no improve 1/10)
+  Epoch 25/50 | train=1.0753 val=1.1253 ✓ best
+  Epoch 26/50 | train=1.0713 val=1.0998 ✓ best
+  Epoch 27/50 | train=1.0529 val=1.0781 ✓ best
+  Epoch 28/50 | train=1.0409 val=1.0965 (no improve 1/10)
+  Epoch 29/50 | train=1.0250 val=1.0879 (no improve 2/10)
+  Epoch 30/50 | train=1.0244 val=1.0511 ✓ best
+  Epoch 31/50 | train=1.0149 val=1.0528 (no improve 1/10)
+  Epoch 32/50 | train=1.0049 val=1.0522 (no improve 2/10)
+  Epoch 33/50 | train=0.9941 val=1.0487 ✓ best
+  Epoch 34/50 | train=0.9800 val=1.0584 (no improve 1/10)
+  Epoch 35/50 | train=0.9802 val=1.0840 (no improve 2/10)
+  Epoch 36/50 | train=0.9576 val=1.0402 ✓ best
+  Epoch 37/50 | train=0.9580 val=1.2140 (no improve 1/10)
+  Epoch 38/50 | train=0.9427 val=1.0821 (no improve 2/10)
+  Epoch 39/50 | train=0.9524 val=1.0300 ✓ best
+  Epoch 40/50 | train=0.9374 val=1.0740 (no improve 1/10)
+  Epoch 41/50 | train=0.9540 val=1.0198 ✓ best
+  Epoch 42/50 | train=0.9120 val=1.0227 (no improve 1/10)
+  Epoch 43/50 | train=0.9032 val=1.0699 (no improve 2/10)
+  Epoch 44/50 | train=0.8983 val=1.0329 (no improve 3/10)
+  Epoch 45/50 | train=0.8941 val=1.0778 (no improve 4/10)
+  Epoch 46/50 | train=0.8995 val=1.0675 (no improve 5/10)
+  Epoch 47/50 | train=0.8713 val=1.0097 ✓ best
+  Epoch 48/50 | train=0.8702 val=0.9946 ✓ best
+  Epoch 49/50 | train=0.8670 val=1.0522 (no improve 1/10)
+  Epoch 50/50 | train=0.8406 val=1.0332 (no improve 2/10)
+  Training done in 567.7 min
+  Evaluating on test set...
+  AD vs CN  | BalAcc: 0.5363 | AUC: 0.5721
+  Age       | MAE: 5.7444   | r: 0.1254
+  Sex       | BalAcc: 0.8760 | AUC: 0.9396
+
+============================================================
+VARIANT: 2D
+
+  Training 2d | device=cuda
+  Epoch 01/50 | train=1.4080 val=1.4260 ✓ best
+  Epoch 02/50 | train=1.3862 val=1.3784 ✓ best
+  Epoch 03/50 | train=1.3465 val=1.3636 ✓ best
+  Epoch 04/50 | train=1.2723 val=1.3210 ✓ best
+  Epoch 05/50 | train=1.1481 val=1.1481 ✓ best
+  Epoch 06/50 | train=1.0915 val=1.2099 (no improve 1/10)
+  Epoch 07/50 | train=1.0569 val=1.0903 ✓ best
+  Epoch 08/50 | train=1.0198 val=1.0405 ✓ best
+  Epoch 09/50 | train=0.9843 val=1.0550 (no improve 1/10)
+  Epoch 10/50 | train=0.9701 val=1.0106 ✓ best
+  Epoch 11/50 | train=0.9514 val=0.9914 ✓ best
+  Epoch 12/50 | train=0.9136 val=1.0024 (no improve 1/10)
+  Epoch 13/50 | train=0.8995 val=1.0017 (no improve 2/10)
+  Epoch 14/50 | train=0.8766 val=1.0720 (no improve 3/10)
+  Epoch 15/50 | train=0.8638 val=1.0226 (no improve 4/10)
+  Epoch 16/50 | train=0.8377 val=1.0279 (no improve 5/10)
+  Epoch 17/50 | train=0.8128 val=0.9916 (no improve 6/10)
+  Epoch 18/50 | train=0.7795 val=1.0132 (no improve 7/10)
+  Epoch 19/50 | train=0.7661 val=1.0370 (no improve 8/10)
+  Epoch 20/50 | train=0.7648 val=0.9644 ✓ best
+  Epoch 21/50 | train=0.7433 val=0.9984 (no improve 1/10)
+  Epoch 22/50 | train=0.7506 val=0.9652 (no improve 2/10)
+  Epoch 23/50 | train=0.7317 val=0.9837 (no improve 3/10)
+  Epoch 24/50 | train=0.7216 val=0.9370 ✓ best
+  Epoch 25/50 | train=0.7053 val=0.9579 (no improve 1/10)
+  Epoch 26/50 | train=0.7022 val=0.9641 (no improve 2/10)
+  Epoch 27/50 | train=0.6928 val=0.9752 (no improve 3/10)
+  Epoch 28/50 | train=0.6754 val=0.9459 (no improve 4/10)
+  Epoch 29/50 | train=0.6709 val=0.9801 (no improve 5/10)
+  Epoch 30/50 | train=0.6599 val=1.0084 (no improve 6/10)
+  Epoch 31/50 | train=0.6388 val=0.9712 (no improve 7/10)
+  Epoch 32/50 | train=0.6243 val=0.9523 (no improve 8/10)
+  Epoch 33/50 | train=0.6208 val=0.9297 ✓ best
+  Epoch 34/50 | train=0.6199 val=0.9229 ✓ best
+  Epoch 35/50 | train=0.6084 val=0.9505 (no improve 1/10)
+  Epoch 36/50 | train=0.6023 val=0.9505 (no improve 2/10)
+  Epoch 37/50 | train=0.5956 val=0.9320 (no improve 3/10)
+  Epoch 38/50 | train=0.5889 val=0.9420 (no improve 4/10)
+  Epoch 39/50 | train=0.5823 val=0.9221 ✓ best
+  Epoch 40/50 | train=0.5766 val=0.9173 ✓ best
+  Epoch 41/50 | train=0.5698 val=0.9551 (no improve 1/10)
+  Epoch 42/50 | train=0.5672 val=0.9341 (no improve 2/10)
+  Epoch 43/50 | train=0.5533 val=0.9573 (no improve 3/10)
+  Epoch 44/50 | train=0.5613 val=0.9558 (no improve 4/10)
+  Epoch 45/50 | train=0.5497 val=1.0481 (no improve 5/10)
+  Epoch 46/50 | train=0.5395 val=0.9530 (no improve 6/10)
+  Epoch 47/50 | train=0.5202 val=0.9343 (no improve 7/10)
+  Epoch 48/50 | train=0.5187 val=0.9497 (no improve 8/10)
+  Epoch 49/50 | train=0.5130 val=0.9405 (no improve 9/10)
+  Epoch 50/50 | train=0.5073 val=0.9772 (no improve 10/10)
+  Early stopping at epoch 50
+  Training done in 574.6 min
+  Evaluating on test set...
+  AD vs CN  | BalAcc: 0.6167 | AUC: 0.6763
+  Age       | MAE: 5.6138   | r: 0.2792
+  Sex       | BalAcc: 0.9226 | AUC: 0.9802
+
+============================================================
+VARIANT: 2.5D_MULTI
+
+  Training 2.5d_multi | device=cuda
+  Epoch 01/50 | train=1.3879 val=1.3475 ✓ best
+  Epoch 02/50 | train=1.3542 val=1.3108 ✓ best
+  Epoch 03/50 | train=1.2477 val=1.1740 ✓ best
+  Epoch 04/50 | train=1.1166 val=1.0795 ✓ best
+  Epoch 05/50 | train=1.0413 val=1.0475 ✓ best
+  Epoch 06/50 | train=0.9849 val=0.9716 ✓ best
+  Epoch 07/50 | train=0.9446 val=0.9614 ✓ best
+  Epoch 08/50 | train=0.9268 val=0.9461 ✓ best
+  Epoch 09/50 | train=0.8875 val=0.9444 ✓ best
+  Epoch 10/50 | train=0.8616 val=0.8926 ✓ best
+  Epoch 11/50 | train=0.8341 val=0.9716 (no improve 1/10)
+  Epoch 12/50 | train=0.8305 val=0.9480 (no improve 2/10)
+  Epoch 13/50 | train=0.8080 val=0.8701 ✓ best
+  Epoch 14/50 | train=0.7823 val=0.8693 ✓ best
+  Epoch 15/50 | train=0.7734 val=0.8945 (no improve 1/10)
+  Epoch 16/50 | train=0.7612 val=1.1899 (no improve 2/10)
+  Epoch 17/50 | train=0.7380 val=0.8978 (no improve 3/10)
+  Epoch 18/50 | train=0.7298 val=0.8530 ✓ best
+  Epoch 19/50 | train=0.6952 val=0.8701 (no improve 1/10)
+  Epoch 20/50 | train=0.7089 val=0.9109 (no improve 2/10)
+  Epoch 21/50 | train=0.6644 val=0.8477 ✓ best
+  Epoch 22/50 | train=0.6504 val=0.8387 ✓ best
+  Epoch 23/50 | train=0.6397 val=0.8341 ✓ best
+  Epoch 24/50 | train=0.6261 val=0.8936 (no improve 1/10)
+  Epoch 25/50 | train=0.6320 val=1.1707 (no improve 2/10)
+  Epoch 26/50 | train=0.6715 val=0.8849 (no improve 3/10)
+  Epoch 27/50 | train=0.5933 val=1.1702 (no improve 4/10)
+  Epoch 28/50 | train=0.5877 val=0.8130 ✓ best
+  Epoch 29/50 | train=0.5647 val=0.8199 (no improve 1/10)
+  Epoch 30/50 | train=0.5435 val=0.8875 (no improve 2/10)
+  Epoch 31/50 | train=0.5225 val=0.8413 (no improve 3/10)
+  Epoch 32/50 | train=0.5141 val=0.8093 ✓ best
+  Epoch 33/50 | train=0.5022 val=0.8332 (no improve 1/10)
+  Epoch 34/50 | train=0.4820 val=0.8488 (no improve 2/10)
+  Epoch 35/50 | train=0.4360 val=0.8202 (no improve 3/10)
+  Epoch 36/50 | train=0.4620 val=0.9400 (no improve 4/10)
+  Epoch 37/50 | train=0.4220 val=0.8640 (no improve 5/10)
+  Epoch 38/50 | train=0.3824 val=0.8881 (no improve 6/10)
+  Epoch 39/50 | train=0.3172 val=0.9110 (no improve 7/10)
+  Epoch 40/50 | train=0.2908 val=0.9264 (no improve 8/10)
+  Epoch 41/50 | train=0.2831 val=1.0380 (no improve 9/10)
+  Epoch 42/50 | train=0.2744 val=0.9044 (no improve 10/10)
+  Early stopping at epoch 42
+  Training done in 489.9 min
+  Evaluating on test set...
+  AD vs CN  | BalAcc: 0.6588 | AUC: 0.7154
+  Age       | MAE: 5.4426   | r: 0.3300
+  Sex       | BalAcc: 0.9452 | AUC: 0.9838
+
+============================================================
+VARIANT: 2.5D_SLAB
+
+  Training 2.5d_slab | device=cuda
+  Epoch 01/50 | train=1.4073 val=1.3710 ✓ best
+  Epoch 02/50 | train=1.3635 val=1.3375 ✓ best
+  Epoch 03/50 | train=1.3305 val=1.3195 ✓ best
+  Epoch 04/50 | train=1.2501 val=1.1978 ✓ best
+  Epoch 05/50 | train=1.1737 val=1.1450 ✓ best
+  Epoch 06/50 | train=1.1035 val=1.0846 ✓ best
+  Epoch 07/50 | train=1.0445 val=1.0507 ✓ best
+  Epoch 08/50 | train=0.9829 val=1.0268 ✓ best
+  Epoch 09/50 | train=0.9829 val=1.0073 ✓ best
+  Epoch 10/50 | train=0.9295 val=0.9509 ✓ best
+  Epoch 11/50 | train=0.8763 val=0.9705 (no improve 1/10)
+  Epoch 12/50 | train=0.8568 val=0.9131 ✓ best
+  Epoch 13/50 | train=0.8491 val=0.9459 (no improve 1/10)
+  Epoch 14/50 | train=0.8151 val=0.9285 (no improve 2/10)
+  Epoch 15/50 | train=0.7805 val=0.8798 ✓ best
+  Epoch 16/50 | train=0.7561 val=0.9471 (no improve 1/10)
+  Epoch 17/50 | train=0.7447 val=0.9270 (no improve 2/10)
+  Epoch 18/50 | train=0.7339 val=0.8998 (no improve 3/10)
+  Epoch 19/50 | train=0.7141 val=0.8489 ✓ best
+  Epoch 20/50 | train=0.6983 val=1.0744 (no improve 1/10)
+  Epoch 21/50 | train=0.6904 val=0.8891 (no improve 2/10)
+  Epoch 22/50 | train=0.6782 val=1.0725 (no improve 3/10)
+  Epoch 23/50 | train=0.6406 val=1.0746 (no improve 4/10)
+  Epoch 24/50 | train=0.6153 val=0.9487 (no improve 5/10)
+  Epoch 25/50 | train=0.5980 val=0.8818 (no improve 6/10)
+  Epoch 26/50 | train=0.5541 val=0.8865 (no improve 7/10)
+  Epoch 27/50 | train=0.5366 val=0.9521 (no improve 8/10)
+  Epoch 28/50 | train=0.5236 val=0.8614 (no improve 9/10)
+  Epoch 29/50 | train=0.5129 val=0.8901 (no improve 10/10)
+  Early stopping at epoch 29
+  Training done in 346.3 min
+  Evaluating on test set...
+  AD vs CN  | BalAcc: 0.5809 | AUC: 0.6523
+  Age       | MAE: 5.6312   | r: 0.3076
+  Sex       | BalAcc: 0.9259 | AUC: 0.9806
+
+============================================================
+VARIANT: 3D
+
+  Training 3d | device=cuda
+  Epoch 01/50 | train=1.3589 val=1.3375 ✓ best
+  Epoch 02/50 | train=1.2655 val=1.2147 ✓ best
+  Epoch 03/50 | train=1.1784 val=1.2252 (no improve 1/10)
+  Epoch 04/50 | train=1.1117 val=1.1162 ✓ best
+  Epoch 05/50 | train=1.0623 val=1.0653 ✓ best
+  Epoch 06/50 | train=1.0229 val=1.1192 (no improve 1/10)
+  Epoch 07/50 | train=0.9779 val=0.9658 ✓ best
+  Epoch 08/50 | train=0.9405 val=0.9378 ✓ best
+  Epoch 09/50 | train=0.8960 val=0.8862 ✓ best
+  Epoch 10/50 | train=0.9009 val=1.0179 (no improve 1/10)
+  Epoch 11/50 | train=0.8511 val=0.8814 ✓ best
+  Epoch 12/50 | train=0.8228 val=0.8549 ✓ best
+  Epoch 13/50 | train=0.7944 val=0.8386 ✓ best
+  Epoch 14/50 | train=0.7708 val=1.0211 (no improve 1/10)
+  Epoch 15/50 | train=0.7679 val=0.7915 ✓ best
+  Epoch 16/50 | train=0.7435 val=0.7721 ✓ best
+  Epoch 17/50 | train=0.7131 val=0.7940 (no improve 1/10)
+  Epoch 18/50 | train=0.7160 val=0.7387 ✓ best
+  Epoch 19/50 | train=0.6859 val=0.7429 (no improve 1/10)
+  Epoch 20/50 | train=0.7025 val=0.8622 (no improve 2/10)
+  Epoch 21/50 | train=0.6720 val=0.7697 (no improve 3/10)
+  Epoch 22/50 | train=0.6565 val=0.7294 ✓ best
+  Epoch 23/50 | train=0.6541 val=0.7479 (no improve 1/10)
+  Epoch 24/50 | train=0.6404 val=0.8145 (no improve 2/10)
+  Epoch 25/50 | train=0.6184 val=0.7056 ✓ best
+  Epoch 26/50 | train=0.6094 val=0.7295 (no improve 1/10)
+  Epoch 27/50 | train=0.6118 val=0.7481 (no improve 2/10)
+  Epoch 28/50 | train=0.6054 val=0.7144 (no improve 3/10)
+  Epoch 29/50 | train=0.5865 val=0.9699 (no improve 4/10)
+  Epoch 30/50 | train=0.6049 val=0.7628 (no improve 5/10)
+  Epoch 31/50 | train=0.5589 val=0.7013 ✓ best
+  Epoch 32/50 | train=0.5421 val=0.6734 ✓ best
+  Epoch 33/50 | train=0.5482 val=0.6853 (no improve 1/10)
+  Epoch 34/50 | train=0.5564 val=0.6807 (no improve 2/10)
+  Epoch 35/50 | train=0.5390 val=0.6865 (no improve 3/10)
+  Epoch 36/50 | train=0.5100 val=0.7061 (no improve 4/10)
+  Epoch 37/50 | train=0.5226 val=0.7039 (no improve 5/10)
+  Epoch 38/50 | train=0.5073 val=0.6986 (no improve 6/10)
+  Epoch 39/50 | train=0.4518 val=0.6904 (no improve 7/10)
+  Epoch 40/50 | train=0.4374 val=0.6772 (no improve 8/10)
+  Epoch 41/50 | train=0.4348 val=0.6863 (no improve 9/10)
+  Epoch 42/50 | train=0.4250 val=0.6447 ✓ best
+  Epoch 43/50 | train=0.4055 val=0.6704 (no improve 1/10)
+  Epoch 44/50 | train=0.3994 val=0.6591 (no improve 2/10)
+  Epoch 45/50 | train=0.3830 val=0.6606 (no improve 3/10)
+  Epoch 46/50 | train=0.3826 val=0.6790 (no improve 4/10)
+  Epoch 47/50 | train=0.3842 val=0.7701 (no improve 5/10)
+  Epoch 48/50 | train=0.3569 val=0.7451 (no improve 6/10)
+  Epoch 49/50 | train=0.3351 val=0.6673 (no improve 7/10)
+  Epoch 50/50 | train=0.3243 val=0.7208 (no improve 8/10)
+  Training done in 666.1 min
+  Evaluating on test set...
+  AD vs CN  | BalAcc: 0.7324 | AUC: 0.8076
+  Age       | MAE: 5.2282   | r: 0.4068
+  Sex       | BalAcc: 0.9782 | AUC: 0.9983
+
+============================================================
+TRAINED CNN — FULL DIMENSIONALITY COMPARISON (Test set)
+
+              AD/CN BalAcc  AD/CN AUC  Age MAE   Age r  Sex BalAcc  Sex AUC
+1D (flatten)        0.5245     0.5986   5.7033  0.1404      0.8350   0.9206
+1D (profile)        0.5363     0.5721   5.7444  0.1254      0.8760   0.9396
+2D                  0.6167     0.6763   5.6138  0.2792      0.9226   0.9802
+2.5D (multi)        0.6588     0.7154   5.4426  0.3300      0.9452   0.9838
+2.5D (slab)         0.5809     0.6523   5.6312  0.3076      0.9259   0.9806
+3D                  0.7324     0.8076   5.2282  0.4068      0.9782   0.9983
+
+============================================================
+UNTRAINED vs TRAINED — 3D only
+                        Untrained      Trained          Δ
+  AD/CN BalAcc             0.5755       0.7324    +0.1569
+  AD/CN AUC                0.6217       0.8076    +0.1859
+  Age MAE                  5.1624       5.2282    -0.0658
+  Age r                    0.4347       0.4068    -0.0279
+  Sex BalAcc               0.9219       0.9782    +0.0563
+  Sex AUC                  0.9716       0.9983    +0.0267
+
+Saved to: /home/ads_sry/royseo/untrained-cnn-project/results/results_trained_cnn_multitask.csv
+
+Done.
